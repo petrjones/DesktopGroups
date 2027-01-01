@@ -8,23 +8,25 @@ Desktop Groups is a free Windows utility for anyone who regularly opens the same
 
 ## Download
 
-Open the release, expand **Assets**, and download `PJSoft-Desktop-Groups-Setup-1.7.2.exe`. The same installer can update an existing installation and preserve your groups, settings, and window layouts. [Download the latest release](https://github.com/petrjones/DesktopGroups/releases/latest)
+Open the release, expand **Assets**, and download `PJSoft-Desktop-Groups-Setup-1.8.0.exe`. The same installer can update an existing installation and preserve your groups, settings, and window layouts. [Download the latest release](https://github.com/petrjones/DesktopGroups/releases/latest)
 
-## What’s new in 1.7.2
+## What’s new in 1.8.0
 
-- **Different layouts for different monitor setups.** The app can distinguish two setups even if they have the same number of screens. For example, save Word on the left at home and on the right at work, next to a PDF reader on a portrait display. Save the layout once on each setup. Desktop Groups then chooses the variant using monitor identity, resolution, orientation, and arrangement.
-- **Check readiness before launching.** A check can catch missing files or apps, unavailable monitors, and items that match more than one open window. **Launch all** checks the group before opening its items.
-- **Optional restart after a crash.** Enable the option for individual apps. Desktop Groups offers to restart a confirmed crashed app and can try to return its window to its saved position.
-- **Improved panel and window placement.** Desktop panels return to their saved positions and sizes after Windows finishes detecting the screens at sign-in or wake. When you move an application window by hand during restoration, that move takes priority.
-- **Clear monitor labels.** **Save window layout** shows the Windows display number, position, and model when available, followed by the technical `DISPLAY` name in parentheses.
+- **Switch between work sets.** Click **⇄** on the group you are using. Desktop Groups keeps recognized apps shared by both groups open, starts the missing apps, and applies the destination group’s saved layout. For example, when you switch from Main app to Trading, Chrome, Opera, and ChatGPT stay open while Firefox and TradingView start.
+- **Launch all reuses open apps.** Recognized windows of the destination group are reused even when minimized. Desktop Groups offers to switch only when it knows the previous group on the same virtual desktop and finds windows to close. You can also launch while keeping those windows open.
+- **Choose what happens next time.** Select **Only launch missing apps next time** to keep existing windows open on future launches. Re-enable the prompt under **Data → Offer to switch groups when launching**. You can still switch manually with **⇄**.
+- **Desktop panel recovery.** If Windows minimizes a panel to a narrow title strip, Desktop Groups restores its normal state and checks its saved position and size once the display setup has settled.
 
-See the complete changes and the installer checksum on the release page. [Release notes for 1.7.2](https://github.com/petrjones/DesktopGroups/releases/tag/v1.7.2)
+See the complete changes and the installer checksum on the release page. [Release notes for 1.8.0](https://github.com/petrjones/DesktopGroups/releases/tag/v1.8.0)
 
 ## Main features
 
 - Put applications, documents, PDF manuals, shortcuts, and web links in named groups.
 - Launch a group in a defined order. Set a delay or wait for a recognizable window for individual items.
 - Save and restore window positions, sizes, monitors, and maximized states. Layout operations apply to the active Windows virtual desktop.
+- Save separate layouts for monitor setups with different screens, resolutions, orientations, or arrangements, even if they have the same number of monitors. The layout dialog shows Windows display numbers and technical display names.
+- Check for missing files or apps, unavailable displays, and ambiguous window matches before starting a group.
+- Enable an optional restart offer for individual apps after a confirmed crash. Desktop Groups can try to put the restarted app’s window back in its saved position.
 - Resize desktop panels by dragging their edges. Tiles reflow to fit the panel, and you can temporarily hide a group from the desktop.
 - Keep reference files in a group and open them individually when needed.
 - Use **Close all** to ask recognized windows to close. Applications can prompt you to save changes.
@@ -40,6 +42,7 @@ See the complete changes and the installer checksum on the release page. [Releas
 3. Open the applications and arrange the windows across your monitors.
 4. Click **Save window layout**, select the windows belonging to the group, and confirm.
 5. Click **Launch all** to open the group and restore the layout. Use **Check readiness** for a separate check before launch.
+6. To move to another group, click **⇄** on the panel you are using and select the new group.
 
 ## Requirements and installation
 
@@ -65,23 +68,25 @@ Skupiny na ploše jsou bezplatná aplikace pro Windows pro každého, kdo pravid
 
 ## Stažení
 
-Na stránce vydání rozbal **Assets** a stáhni `PJSoft-Desktop-Groups-Setup-1.7.2.exe`. Stejný instalátor můžeš použít i k aktualizaci, při které zachová uložené skupiny, nastavení a rozložení oken. [Stáhnout nejnovější vydání](https://github.com/petrjones/DesktopGroups/releases/latest)
+Na stránce vydání rozbal **Assets** a stáhni `PJSoft-Desktop-Groups-Setup-1.8.0.exe`. Stejný instalátor můžeš použít i k aktualizaci, při které zachová uložené skupiny, nastavení a rozložení oken. [Stáhnout nejnovější vydání](https://github.com/petrjones/DesktopGroups/releases/latest)
 
-## Co je nového ve verzi 1.7.2
+## Co je nového ve verzi 1.8.0
 
-- **Různá rozložení pro různé sestavy.** Program rozliší i dvě sestavy se stejným počtem obrazovek. Doma si můžeš uložit Word vlevo, v práci vpravo vedle čtečky PDF na výšku. Na každé sestavě uložíš rozložení jednou. Program pak vybírá podle identity monitorů, rozlišení, orientace a vzájemné polohy.
-- **Kontrola připravenosti před spuštěním.** Program může včas upozornit na chybějící soubor či aplikaci, nedostupný monitor nebo více oken odpovídajících jedné položce. **Spustit vše** provádí kontrolu ještě před otevřením položek skupiny.
-- **Volitelná obnova po pádu.** Nastavuje se u jednotlivých aplikací. Po potvrzeném pádu Skupiny nabídnou nové spuštění aplikace a mohou se pokusit vrátit její okno na uložené místo.
-- **Spolehlivější umístění panelů a oken.** Po přihlášení nebo probuzení obrazovek se panely vrátí na uložená místa a rozměry, jakmile Windows ustálí sestavu monitorů. Ruční přesun okna během obnovy má přednost.
-- **Přehlednější označení monitorů.** V dialogu **Uložit rozložení oken** je číslo podle Windows, poloha a dostupný název modelu. Technické označení `DISPLAY` je v závorce.
+- **Přepínání mezi pracovními sadami.** Klikni na **⇄** u skupiny, kterou právě používáš. Rozpoznané společné aplikace zůstanou otevřené, spustí se chybějící a použije se rozložení cílové skupiny. Při přechodu z Main app na Trading například zůstanou otevřené Chrome, Opera a ChatGPT a přidají se Firefox a TradingView.
+- **Spustit vše využívá otevřené aplikace.** Platí to i pro rozpoznaná minimalizovaná okna. Program nabídne přepnutí jen tehdy, když zná předchozí skupinu na stejné virtuální ploše a najde její okna k zavření. Můžeš také pokračovat se všemi okny otevřenými.
+- **Volba pro příští spuštění.** Pokud zvolíš **Příště jen doplnit chybějící aplikace**, při dalším spuštění zůstanou stávající okna otevřená. Dotaz znovu zapneš v nabídce **Data → Nabízet přepnutí při spuštění skupiny**. Ruční přepnutí přes **⇄** funguje dál.
+- **Obnova panelů na ploše.** Když Windows zmenší panel na úzký pruh se záhlavím, program obnoví jeho běžný stav a po ustálení sestavy monitorů zkontroluje uloženou polohu a velikost.
 
-Úplný přehled změn a kontrolní součet instalátoru jsou na stránce vydání. [Poznámky k vydání 1.7.2](https://github.com/petrjones/DesktopGroups/releases/tag/v1.7.2)
+Úplný přehled změn a kontrolní součet instalátoru jsou na stránce vydání. [Poznámky k vydání 1.8.0](https://github.com/petrjones/DesktopGroups/releases/tag/v1.8.0)
 
 ## Hlavní funkce
 
 - Udržuj aplikace, dokumenty, PDF návody, zástupce a webové odkazy v pojmenovaných skupinách.
 - Spouštěj skupinu v nastaveném pořadí. U jednotlivých položek můžeš přidat prodlevu nebo čekání na rozpoznatelné okno.
 - Ukládej polohu, velikost, monitor a maximalizaci oken. Rozložení se obnovuje na aktivní virtuální ploše Windows.
+- Ukládej vlastní rozložení pro různé monitory, rozlišení, orientaci nebo uspořádání obrazovek, i když je počet monitorů stejný. Dialog ukazuje čísla obrazovek podle Windows i technická označení.
+- Před spuštěním skupiny zkontroluj, zda nechybí soubor nebo aplikace, je dostupný monitor a lze jednoznačně rozpoznat okno.
+- U jednotlivých aplikací můžeš povolit nabídku znovuspuštění po potvrzeném pádu. Program se pak může pokusit vrátit okno na uložené místo.
 - Měň rozměry panelů tažením za okraje. Dlaždice se přeskupí a vybrané skupiny můžeš dočasně skrýt z plochy.
 - Ponech si ve skupině i příručky nebo pomocné soubory a podle potřeby je otevírej samostatně.
 - Tlačítkem **Ukončit vše** požádej rozpoznaná okna o zavření. Aplikace mohou nabídnout uložení změn.
@@ -97,6 +102,7 @@ Na stránce vydání rozbal **Assets** a stáhni `PJSoft-Desktop-Groups-Setup-1.
 3. Otevři aplikace a rozmísti jejich okna na monitorech.
 4. Klikni na **Uložit rozložení oken**, vyber okna patřící ke skupině a potvrď.
 5. Kliknutím na **Spustit vše** skupinu otevřeš a obnovíš rozložení. Pro samostatnou kontrolu před spuštěním použij **Zkontrolovat připravenost**.
+6. Pokud chceš přejít na jinou skupinu, klikni na **⇄** na panelu skupiny, kterou právě používáš, a vyber cílovou skupinu.
 
 ## Požadavky a instalace
 
